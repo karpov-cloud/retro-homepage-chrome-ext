@@ -1,0 +1,5 @@
+{
+  "extName": { "message": "bookmarkOS — retro new tab" },
+  "extDesc": { "message": "Turns the new tab into a retro desktop: pixel-art shortcuts made from site icons or emoji, a terminal, and grazing sheep." },
+  "newTab": { "message": "New Tab" }
+}

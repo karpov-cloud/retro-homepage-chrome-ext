@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Tab</title>
+  <!-- theme before first paint (inline scripts are forbidden by the extension CSP, hence a separate file) -->
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="desktop" class="desktop">
+    <div id="icons" class="icons" role="listbox" aria-multiselectable="false"></div>
+    <div id="windows"></div>
+  </main>
+
+  <div id="start-menu" class="start-menu bevel-out" hidden role="menu">
+    <div class="start-menu__side"><span>bookmarkOS</span></div>
+    <ul class="start-menu__items" id="start-items" role="none"></ul>
+  </div>
+
+  <footer class="taskbar bevel-out">
+    <button id="start-btn" class="btn start-btn" aria-haspopup="menu" aria-expanded="false"></button>
+    <div id="tasks" class="tasks"></div>
+    <div class="tray bevel-in">
+      <button id="tray-tabs" class="tray__btn tray__stat" hidden><img alt=""><span></span></button>
+      <button id="tray-battery" class="tray__btn tray__stat" hidden><img alt=""><span></span></button>
+      <button id="theme-toggle" class="tray__btn tray__icon"><img alt=""></button>
+      <button id="crt-toggle" class="tray__btn">CRT</button>
+      <time id="clock"></time>
+    </div>
+  </footer>
+
+  <div id="shutdown" class="shutdown" hidden>
+    <p class="shutdown__wait"></p>
+    <p class="shutdown__safe" hidden></p>
+    <p class="shutdown__hint" hidden> <span class="blink">_</span></p>
+  </div>
+
+  <div class="crt" aria-hidden="true"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
