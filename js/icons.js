@@ -4,7 +4,7 @@
 export const PAL = {
   "#": "#141414", w: "#ffffff", g: "#c6c3bd", d: "#85827c", k: "#0c140f", G: "#45ff7d",
   y: "#f7cf3d", Y: "#c99a1e", r: "#e2483d", R: "#9c2a26", l: "#3fa34d", b: "#4d7ee8", B: "#24429c",
-  s: "#d6d0c4", f: "#2e2a27",
+  s: "#d6d0c4", f: "#2e2a27", t: "#1d9bf0", T: "#0c7abf", c: "#b4e1fa",
 };
 
 export const ICONS = {
@@ -183,6 +183,12 @@ export const ICONS = {
     "................", "................", "................", "...##########...",
     "..#gggggggggg#..", ".#ggg#gggggrgg#.", ".#gg###gggrgrg#.", ".#ggg#gggggrgg#.",
     ".#gggggggggggg#.", ".#gggg####gggg#.", ".#ggg#....#ggg#.", "..###......###..",
+  ],
+  bluebird: [
+    "................", "................", ".........####...", "........#tttt#..",
+    ".......#tttttt#.", ".......#ttwkttyy", ".#.....#tttttyy.", "#t##..#ttttttt#.",
+    "#ttt##tttttttt#.", ".#ttttTTTtttct#.", ".#tttTTTTTtcct#.", "..#tttTTTtccc#..",
+    "...#tttttccc#...", "....#tttttt#....", ".....#y##y#.....",
   ],
   // ---- task manager ----
   taskmgr: [

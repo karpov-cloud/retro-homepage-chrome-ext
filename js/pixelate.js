@@ -132,10 +132,13 @@ const fingerprint = (im) => {
   g.drawImage(im, 0, 0, 16, 16);
   return g.getImageData(0, 0, 16, 16).data.join(",");
 };
+// twitter.com now redirects to x.com, so Chrome caches the new logo for it; give the old address a blue bird instead
+const isTwitter = (url) => { try { return /(^|\.)twitter\.com$/i.test(new URL(url).hostname); } catch { return false; } };
 let defaultPrint = null; // what Chrome's "globe" looks like for an unknown site
 
 /** Site favicon → { icon, known }. known=false means Chrome hasn't seen the site yet (the default globe came back). */
 export async function faviconIcon(pageUrl, opts) {
+  if (isTwitter(pageUrl)) return { icon: { p: "bluebird" }, known: true }; // the old bird, not Chrome's cached x.com logo
   if (!IS_EXT) return { icon: null, known: false }; // local development without the extension
   try {
     if (defaultPrint === null) defaultPrint = fingerprint(await loadImage(faviconUrl("https://bookmarkos.invalid/")));
